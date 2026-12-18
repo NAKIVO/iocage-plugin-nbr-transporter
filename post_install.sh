@@ -1,8 +1,8 @@
 #!/bin/sh
 
 PRODUCT='NAKIVO Backup & Replication'
-URL="https://d111xps0uy3x00.cloudfront.net/res/product/NAKIVO_Transporter_Installer_v11.3.0.122164.sh"
-SHA256="4f5a7c54211b6991988c5cc26b2636732a66178ecdc76736da81164b459cf8c6"
+URL="https://d111xps0uy3x00.cloudfront.net/res/product/NAKIVO_Transporter_Installer_v11.3.1.125997.sh"
+SHA256="51e89ef7853bf9f45f22204ad5779a5cfc3385b3d39022d9417fb384160d1179"
 
 PRODUCT_ROOT="/usr/local/nakivo"
 INSTALL="inst.sh"
